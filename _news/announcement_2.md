@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-🏆 Honored to receive the **National Scholarship** in 2025!
+Honored to receive the **National Scholarship** in 2025!

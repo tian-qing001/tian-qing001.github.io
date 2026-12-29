@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-✨ I joined ByteDance Seed as a **Top Seed Intern**, working on LLM architecture research with a focus on context scaling and continual learning.
+I joined ByteDance Seed as a **Top Seed Intern**, working on LLM architecture research with a focus on context scaling and continual learning.

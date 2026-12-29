@@ -6,4 +6,4 @@ inline: true
 related_posts: false
 ---
 
-🎉 Our paper **Agent Attention: On the Integration of Softmax and Linear Attention** is accepted at **ECCV 2024**!
+Our paper **Agent Attention: On the Integration of Softmax and Linear Attention** is accepted at **ECCV 2024**!

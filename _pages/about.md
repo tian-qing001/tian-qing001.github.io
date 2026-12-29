@@ -20,7 +20,7 @@ social: true # social icons, rendered under the affiliation lines in the header
 announcements:
   enabled: true # includes a list of news items
   scrollable: false
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  limit: # leave blank to include all the news in the `_news` folder
 
 latest_posts:
   enabled: false
@@ -30,4 +30,4 @@ latest_posts:
 
 I am a Ph.D. candidate at [Tsinghua University](https://www.tsinghua.edu.cn/en/), advised by [Prof. Gao Huang](http://www.gaohuang.net/) at [LeapLab](https://www.leaplab.ai/). I received my B.Eng. from Tsinghua University in 2023. I am currently a Top Seed Intern at ByteDance Seed.
 
-My research centers on efficient and scalable architecture design, with a focus on test-time training, sequence modeling, context scaling, and continual learning. My work [ViT<sup>3</sup>: Unlocking Test-Time Training in Vision](https://arxiv.org/abs/2512.01643) was selected as a **CVPR 2026 Best Paper Finalist** (15 / 16,092 submissions) and an Oral presentation.
+My research centers on efficient and scalable architecture design, with a focus on sequence modeling, context scaling, test-time training, and continual learning. My work [ViT<sup>3</sup>: Unlocking Test-Time Training in Vision](https://arxiv.org/abs/2512.01643) was selected as a **CVPR 2026 Best Paper Finalist** (15 / 16,092 submissions) and an Oral presentation.

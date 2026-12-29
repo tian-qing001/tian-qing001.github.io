@@ -19,7 +19,7 @@
       year: 2023.09 - Present
       description:
         - 'Advisor: <a href="http://www.gaohuang.net/">Prof. Gao Huang</a>'
-        - Research on efficient and scalable architecture design, with a focus on test-time training, sequence modeling, context scaling, and continual learning.
+        - Research on efficient and scalable architecture design, with a focus on sequence modeling, context scaling, test-time training, and continual learning.
     - title: B.Eng. in Automation
       institution: Tsinghua University, Beijing, China
       icon: tsinghua.png

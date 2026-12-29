@@ -6,4 +6,4 @@ inline: true
 related_posts: false
 ---
 
-🎉 Two first-author papers, **Demystify Mamba in Vision: A Linear Attention Perspective** and **Bridging the Divide: Reconsidering Softmax and Linear Attention**, are accepted at **NeurIPS 2024**!
+Two first-author papers, **Demystify Mamba in Vision: A Linear Attention Perspective** and **Bridging the Divide: Reconsidering Softmax and Linear Attention**, are accepted at **NeurIPS 2024**!
